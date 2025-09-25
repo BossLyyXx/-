@@ -1,0 +1,1 @@
+DATABASE_URL="postgresql://pos_1x3z_user:YOUR_NEW_PASSWORD@dpg-..../pos_1x3z"
